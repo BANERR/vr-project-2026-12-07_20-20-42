@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: dec63099e8082bd4e9002745a653e128, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d48c4a5a4b807cf40871956f7406e2a8, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: e2d78e4d91ad63a43b68da0e5a45bbfa, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: bfcf683cbac79cc4e9421d3e6e6d9d7c, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: bfa7148d7ef541d478d4417bf27d2112, type: 2}
+  m_UseUCBPForAssetBundles: 0
